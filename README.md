@@ -44,5 +44,5 @@ Aplicație desktop destinată secretariatului unei instituții de învățămân
 
 \## Prototip Figma
 
-\[Link către prototip](LINK\_FIGMA)
+[https://www.figma.com/design/2DpmbvRMxfEdifCefYepaH/Eviden%C8%9Ba-elevilor-%C8%99i-a-reu%C8%99itei-%C8%99colare?node-id=0-1\&t=XZ45nvQr5QgC9fsc-1](https://www.figma.com/design/2DpmbvRMxfEdifCefYepaH/Eviden%25C8%259Ba-elevilor-%25C8%2599i-a-reu%25C8%2599itei-%25C8%2599colare?node-id=0-1&t=XZ45nvQr5QgC9fsc-1)
 
